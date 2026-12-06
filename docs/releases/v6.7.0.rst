@@ -312,6 +312,17 @@ Type annotation changes
 - An exception raised by an event callback no longer stops all further events from being
   delivered by the selector thread.
 
+`tornado.ratelimit`
+~~~~~~~~~~~~~~~~~~~
+
+- New `.SlidingWindowRateLimiter` for per-visitor sliding-window rate limiting backed by
+  one shared SQLite ledger. Multiple processes or machines opening the same file enforce
+  one limit together, the counts survive restarts and machine replacement, concurrent
+  admissions are serialized transactions that cannot overwrite each other, repeated
+  request ids are charged at most once, first-generation integer counters are migrated,
+  and an unreadable ledger is quarantined and treated as empty instead of wedging the
+  process.
+
 `tornado.routing`
 ~~~~~~~~~~~~~~~~~
 

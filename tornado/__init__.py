@@ -49,6 +49,7 @@ __all__ = [
     "platform",
     "process",
     "queues",
+    "ratelimit",
     "routing",
     "simple_httpclient",
     "tcpclient",

@@ -6,6 +6,7 @@ Web framework
    web
    template
    routing
+   ratelimit
    escape
    locale
    websocket

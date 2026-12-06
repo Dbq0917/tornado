@@ -43,6 +43,7 @@ TEST_MODULES = [
     "tornado.test.process_test",
     "tornado.test.property_test",
     "tornado.test.queues_test",
+    "tornado.test.ratelimit_test",
     "tornado.test.routing_test",
     "tornado.test.security_corpus_test",
     "tornado.test.simple_httpclient_test",

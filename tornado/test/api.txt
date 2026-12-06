@@ -708,6 +708,36 @@ tornado.queues.Queue.task_done: method(self)
 tornado.queues.QueueEmpty: class(builtins.Exception)
 tornado.queues.QueueFull: class(builtins.Exception)
 
+[tornado.ratelimit]
+tornado.ratelimit.AdmissionResult: class()
+tornado.ratelimit.AdmissionResult.__delattr__: method(self, name)
+tornado.ratelimit.AdmissionResult.__eq__: method(self, other)
+tornado.ratelimit.AdmissionResult.__hash__: method(self)
+tornado.ratelimit.AdmissionResult.__init__: method(self, allowed, count, limit, retry_after)
+tornado.ratelimit.AdmissionResult.__repr__: method(self)
+tornado.ratelimit.AdmissionResult.__setattr__: method(self, name, value)
+tornado.ratelimit.AdmissionResult.allowed: attribute
+tornado.ratelimit.AdmissionResult.count: attribute
+tornado.ratelimit.AdmissionResult.limit: attribute
+tornado.ratelimit.AdmissionResult.retry_after: attribute
+tornado.ratelimit.Clock: class(typing.Protocol)
+tornado.ratelimit.Clock.now: method(self)
+tornado.ratelimit.SCHEMA_VERSION: data
+tornado.ratelimit.SlidingWindowRateLimiter: class()
+tornado.ratelimit.SlidingWindowRateLimiter.__init__: method(self, path, limit=60, window_seconds=60.0, clock=None, legacy_path=None)
+tornado.ratelimit.SlidingWindowRateLimiter.admit: method(self, visitor, request_id=None)
+tornado.ratelimit.SlidingWindowRateLimiter.clock: attribute
+tornado.ratelimit.SlidingWindowRateLimiter.close: method(self)
+tornado.ratelimit.SlidingWindowRateLimiter.count: method(self, visitor)
+tornado.ratelimit.SlidingWindowRateLimiter.limit: attribute
+tornado.ratelimit.SlidingWindowRateLimiter.path: attribute
+tornado.ratelimit.SlidingWindowRateLimiter.reset: method(self, visitor=None)
+tornado.ratelimit.SlidingWindowRateLimiter.window_seconds: attribute
+tornado.ratelimit.SystemClock: class()
+tornado.ratelimit.SystemClock.now: method(self)
+tornado.ratelimit.logger: data
+
+
 [tornado.routing]
 tornado.routing.AnyMatches: class(tornado.routing.Matcher)
 tornado.routing.AnyMatches.match: method(self, request)
