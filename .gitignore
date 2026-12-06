@@ -20,3 +20,9 @@ secrets.cfg
 # Fuzzer working directories (see maint/fuzz/README.md)
 /maint/fuzz/corpus/
 /maint/fuzz/artifacts/
+
+# soft_delete local runtime stores and test caches
+/.soft-delete-store/
+/soft-delete-data/
+/sd-demo-*/
+/.pytest_cache/
